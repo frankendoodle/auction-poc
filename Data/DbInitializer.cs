@@ -17,10 +17,12 @@ public static class DbInitializer
             new AuctionProperty
             {
                 Title = "Former School",
+                Street = "123 School Street",
                 Address = "44,000 SF",
                 City = "Oscoda",
                 State = "MI",
                 ZipCode = "48750",
+                Country = "USA",
                 StartingBid = 1,
                 PropertyType = "School",
                 SquareFeet = 44000,
@@ -34,10 +36,12 @@ public static class DbInitializer
             new AuctionProperty
             {
                 Title = "Vacant Multi-Use Former Grocery",
+                Street = "456 Main Street",
                 Address = "24,500 SF Building",
                 City = "Prudenville",
                 State = "MI",
                 ZipCode = "48651",
+                Country = "USA",
                 StartingBid = 150000,
                 PropertyType = "Retail",
                 SquareFeet = 24500,
@@ -52,10 +56,12 @@ public static class DbInitializer
             new AuctionProperty
             {
                 Title = "Taylor Road Industrial",
+                Street = "789 Taylor Road",
                 Address = "L-1, Light Industrial Zoning",
                 City = "Auburn Hills",
                 State = "MI",
                 ZipCode = "48326",
+                Country = "USA",
                 StartingBid = 25000,
                 PropertyType = "Industrial",
                 SquareFeet = 0,
@@ -70,10 +76,12 @@ public static class DbInitializer
             new AuctionProperty
             {
                 Title = "The Vegas Motel",
+                Street = "2315 N Broadway",
                 Address = "170 Rooms",
                 City = "Minot",
                 State = "ND",
                 ZipCode = "58703",
+                Country = "USA",
                 StartingBid = 600000,
                 PropertyType = "Hotel",
                 SquareFeet = 335385,
@@ -87,10 +95,12 @@ public static class DbInitializer
             new AuctionProperty
             {
                 Title = "5.3 Acres of Commercially Zoned Freeway Frontage",
+                Street = "1100 I-20",
                 Address = "5.3 Acres",
                 City = "Grand Prairie",
                 State = "TX",
                 ZipCode = "75062",
+                Country = "USA",
                 StartingBid = 750000,
                 PropertyType = "Land",
                 Acres = 5.3,
@@ -105,10 +115,12 @@ public static class DbInitializer
             new AuctionProperty
             {
                 Title = "Former Markham Animal Clinic",
+                Street = "3441-3451 W 159th St",
                 Address = "3441-3451 W 159th St",
                 City = "Markham",
                 State = "IL",
                 ZipCode = "60428",
+                Country = "USA",
                 StartingBid = 50000,
                 PropertyType = "Medical",
                 SquareFeet = 0,
@@ -123,10 +135,12 @@ public static class DbInitializer
             new AuctionProperty
             {
                 Title = "73 +/- Acres | Crowley, TX",
+                Street = "N Trail St",
                 Address = "Over 220 Lots",
                 City = "Crowley",
                 State = "TX",
                 ZipCode = "76036",
+                Country = "USA",
                 StartingBid = 500000,
                 PropertyType = "Land",
                 Acres = 73,
@@ -140,10 +154,12 @@ public static class DbInitializer
             new AuctionProperty
             {
                 Title = "113 Carnegie St",
+                Street = "113 Carnegie St",
                 Address = "13.2 Acres",
                 City = "Greenwood",
                 State = "MS",
                 ZipCode = "38930",
+                Country = "USA",
                 StartingBid = 300000,
                 PropertyType = "Industrial",
                 Acres = 13.2,

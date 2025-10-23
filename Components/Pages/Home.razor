@@ -113,8 +113,19 @@
                     </div>
 
                     <div class="card-location">
-                        <p>@property.Address</p>
+                        @if (!string.IsNullOrEmpty(property.Street))
+                        {
+                            <p>@property.Street</p>
+                        }
+                        @if (!string.IsNullOrEmpty(property.Address))
+                        {
+                            <p>@property.Address</p>
+                        }
                         <p>@property.City, @property.State @property.ZipCode</p>
+                        @if (!string.IsNullOrEmpty(property.Country))
+                        {
+                            <p>@property.Country</p>
+                        }
                     </div>
 
                     <div class="card-actions">
@@ -205,7 +216,7 @@
     private async Task ExportResults()
     {
         var headers = new[] {
-            "Id","Title","Address","City","State","ZipCode","StartingBid","PropertyType",
+            "Id","Title","Street","Address","City","State","ZipCode","Country","StartingBid","PropertyType",
             "SquareFeet","Acres","Zoning","IsLive","HasVideo","IsOpportunityZone","BiddingCloses"
         };
         var sb = new System.Text.StringBuilder();
@@ -216,10 +227,12 @@
             var row = new string[] {
                 p.Id.ToString(),
                 CsvEscape(p.Title),
+                CsvEscape(p.Street),
                 CsvEscape(p.Address),
                 CsvEscape(p.City),
                 CsvEscape(p.State),
                 CsvEscape(p.ZipCode),
+                CsvEscape(p.Country),
                 p.StartingBid.ToString("0.##"),
                 CsvEscape(p.PropertyType),
                 p.SquareFeet.ToString("0.##"),
