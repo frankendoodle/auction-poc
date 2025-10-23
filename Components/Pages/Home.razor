@@ -99,8 +99,19 @@
                     </div>
 
                     <div class="card-location">
-                        <p>@property.Address</p>
+                        @if (!string.IsNullOrEmpty(property.Street))
+                        {
+                            <p>@property.Street</p>
+                        }
+                        @if (!string.IsNullOrEmpty(property.Address))
+                        {
+                            <p>@property.Address</p>
+                        }
                         <p>@property.City, @property.State @property.ZipCode</p>
+                        @if (!string.IsNullOrEmpty(property.Country))
+                        {
+                            <p>@property.Country</p>
+                        }
                     </div>
 
                     <div class="card-actions">
